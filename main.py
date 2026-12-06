@@ -1,20 +1,14 @@
 #!/usr/bin/env python3
-"""make.fun entry: Sum up 6 December's world news in one image.
-
-Writes the pre-built image in this repository to /output/entry.png.
-No network, no randomness, no clock: running it twice writes identical bytes.
-The image itself was built offline with build_image.py (Pillow + DejaVu fonts)
-from news verified on 2026-12-06.
-"""
-import shutil
+"""Write the bundled newspaper page to the contest's output directory."""
 from pathlib import Path
+from shutil import copyfile
 
-SRC = Path(__file__).resolve().parent / "entry.png"
-DST = Path("/output/entry.png")
 
 def main():
-    DST.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(SRC, DST)
+    destination = Path("/output/entry.png")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    copyfile(Path(__file__).resolve().with_name("entry.png"), destination)
+
 
 if __name__ == "__main__":
     main()
