@@ -1,5 +1,11 @@
 # The Sunday Dispatch — v7
 
+[![make.fun bounty](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/190919545/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/190919545/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
+Built for make.fun's ["Sum up 6 December's world news in one image" bounty](https://make.fun/bounty/news-image-20261206).
+
 An illustrated world-news front page for Sunday, 6 December 2026. The 15
 items cover six continents. All seven illustrations are drawn fresh in
 `build_image.py` with Pillow; no photo or asset files are used. The page
